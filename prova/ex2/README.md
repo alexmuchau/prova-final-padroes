@@ -1,0 +1,3 @@
+# Descritivo
+
+Uma plataforma de análise de investimentos precisa calcular o perfil de risco de clientes utilizando diferentes abordagens de cálculo (modelo agressivo, modelo moderado, modelo conservador). Cada abordagem utiliza fórmulas diferentes, pesos distintos e critérios próprios. O software deve permitir que o método de cálculo seja escolhido dinamicamente em tempo de execução, de acordo com o cliente ou conforme configurado por um consultor. Implemente uma solução em Java que permita alternar entre as diferentes lógicas de cálculo sem alterar o fluxo principal de análise, garantindo flexibilidade para adicionar novos modelos sem modificar os existentes.
